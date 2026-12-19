@@ -1,0 +1,9 @@
+# betterleaks value fingerprints for local development and test defaults.
+# Local Postgres password in docker-compose.yml, config/dev.exs and config/test.exs
+a942b37ccfaf5a813b1432caa209a43b9d144e47ad0de1549c289c253e556cd5
+# config/dev.exs secret_key_base
+c6da230e5031e92ce1ec41dc2680cb08d7a5578ffc42a133b641339b61011d4b
+# config/test.exs secret_key_base
+4b33815efeee5c95705cdb3d50900c95364662bd59e77824a2d66066016fee3a
+# Example password in the test/support/data_case.ex doc test
+f9b0078b5df596d2ea19010c001bbd009e651de2c57e8fb7e355f31eb9d3f739
